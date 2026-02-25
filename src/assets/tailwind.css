@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #2f7d5b;
+  --color-secondary: #7fbf9f;
+  --color-accent: #e9f7ef;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-slate-100 text-slate-900;
+    font-family: 'Manrope', 'Segoe UI', sans-serif;
+    background-image:
+      radial-gradient(circle at 18% -8%, rgba(47, 125, 91, 0.16), transparent 32%),
+      radial-gradient(circle at 92% 18%, rgba(127, 191, 159, 0.18), transparent 30%),
+      linear-gradient(180deg, #f8fcfa 0%, #edf7f1 100%);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Sora', 'Manrope', sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-primary to-secondary px-6 py-3 font-semibold text-white shadow-lg shadow-emerald-900/20 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 rounded-full border border-primary/30 bg-white/70 px-6 py-3 font-semibold text-primary backdrop-blur transition-all duration-300 hover:border-primary/60 hover:bg-white;
+  }
+
+  .section-container {
+    @apply relative mx-auto max-w-7xl px-4 py-20 sm:px-6 md:py-24 lg:px-10;
+  }
+
+  .section-head {
+    @apply mb-12 text-center;
+  }
+
+  .section-kicker {
+    @apply inline-flex items-center gap-2 rounded-full border border-primary/15 bg-white/80 px-4 py-1.5 text-sm font-semibold text-primary shadow-sm;
+  }
+
+  .section-title {
+    @apply mt-4 text-4xl font-bold leading-tight text-slate-900 md:text-5xl;
+  }
+
+  .section-subtitle {
+    @apply mx-auto mt-4 max-w-3xl text-base text-slate-600 md:text-lg;
+  }
+
+  .card {
+    @apply rounded-3xl border border-slate-200/70 bg-white/85 shadow-lg shadow-slate-900/5 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl;
+  }
+
+  .badge {
+    @apply section-kicker;
+  }
+
+  .glass-panel {
+    @apply rounded-3xl border border-white/40 bg-white/15 backdrop-blur-md;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary via-emerald-500 to-secondary bg-clip-text text-transparent;
+  }
+
+  .mesh-bg {
+    background-image:
+      radial-gradient(circle at 15% 20%, rgba(47, 125, 91, 0.22), transparent 28%),
+      radial-gradient(circle at 82% 16%, rgba(127, 191, 159, 0.24), transparent 26%),
+      radial-gradient(circle at 50% 90%, rgba(22, 101, 52, 0.14), transparent 34%);
+  }
+
+  .grid-overlay {
+    background-image:
+      linear-gradient(rgba(148, 163, 184, 0.14) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e5e7eb;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--color-primary), #4b9a73);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #4b9a73, var(--color-secondary));
+}
+
+* {
+  @apply transition-colors duration-200;
+}
