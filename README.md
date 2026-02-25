@@ -1,6 +1,6 @@
-# Vue 3 Property Template (compro15)
+# Vue 3 Company Profile Template (compro16)
 
-A modern, responsive property/listing website template built with Vue 3, TailwindCSS, and full CMS integration.
+A modern, responsive company/listing website template built with Vue 3, TailwindCSS, and full CMS integration.
 
 ## Features
 
@@ -8,7 +8,7 @@ A modern, responsive property/listing website template built with Vue 3, Tailwin
 - 🎨 Custom color scheme (Dark Olive, Latte, Milk Foam)
 - 📱 Mobile-first responsive layout
 - 🔄 Dynamic content from CMS API
-- 🏠 Property listing with filtering and pagination
+- 🏠 Company listing with filtering and pagination
 - 📝 Blog and article management
 - 💬 Contact forms and testimonials
 - 🔍 Advanced search and filtering
@@ -45,8 +45,6 @@ src/
 │   └── sections/               # Section components
 │       ├── HeroSection.vue
 │       ├── AboutSection.vue
-│       ├── PropertyListSection.vue
-│       ├── FeaturedPropertiesSection.vue
 │       ├── ServicesSection.vue
 │       ├── TestimonialsSection.vue
 │       ├── FAQSection.vue
@@ -121,7 +119,7 @@ Key endpoints:
 - Site info and settings
 - Custom pages for CMS content
 - Menu items (navbar and footer)
-- Listings (properties)
+- Listings (Company)
 - Blog posts
 - Categories
 
@@ -154,15 +152,7 @@ Each section component fetches content from specific CMS tags:
 - `about_main9` - Title, content, image
 - `about_atribut9` - Attributes (array)
 
-#### PropertyListSection
-- `propertyList_badge9` - Badge text
-- `propertyList_main9` - Title and subtitle
-- `propertyList_button9` - Button text and link
 
-#### FeaturedPropertiesSection
-- `recommend_badge9` - Badge text
-- `recommend_main9` - Title and subtitle
-- `recommend_button9` - Button text and link
 
 #### ServicesSection
 - `service_badge9` - Badge text
@@ -177,7 +167,7 @@ Each section component fetches content from specific CMS tags:
 - `contact_home_badge9` - Badge text
 - `contact_home_main9` - Title and subtitle
 - `contact_home_info9` - Contact info (array)
-- `contact_home_optionProperty9` - Property options (array)
+- `contact_home_optionCompany9` - Company options (array)
 
 ## Features Detail
 
@@ -236,7 +226,7 @@ All components using `defineProps` include the comment `/* global defineProps */
 Ensure:
 1. `LISTING_DISPLAY_IN` is a **number** (not string)
 2. Categories in your listings have matching `display_in` values
-3. Listings are properly filtered by `LISTING_TYPE`
+3. Listings are company filtered by `LISTING_TYPE`
 
 ### Build Errors
 
